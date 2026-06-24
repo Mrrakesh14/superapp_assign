@@ -1,0 +1,153 @@
+.register-page {
+  display: flex;
+  min-height: 100vh;
+}
+
+.register-art {
+  flex: 0 0 44%;
+  background: linear-gradient(135deg, #0e0e1a 0%, #1a1030 50%, #0a0a15 100%);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.art-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  padding: 48px;
+}
+
+.art-logo {
+  width: 72px;
+  height: 72px;
+  background: var(--accent);
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 700;
+  color: white;
+  margin: 0 auto 24px;
+  box-shadow: 0 0 40px var(--accent-glow);
+}
+
+.art-title {
+  font-size: 2.4rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: var(--text-primary);
+}
+
+.art-subtitle {
+  color: var(--text-secondary);
+  font-size: 1rem;
+  line-height: 1.6;
+  max-width: 280px;
+  margin: 0 auto 36px;
+}
+
+.art-features {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+}
+
+.art-feature-tag {
+  background: rgba(108, 99, 255, 0.12);
+  border: 1px solid rgba(108, 99, 255, 0.25);
+  color: var(--accent-light);
+  padding: 8px 20px;
+  border-radius: 40px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.art-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(60px);
+  pointer-events: none;
+}
+
+.art-orb-1 {
+  width: 300px;
+  height: 300px;
+  background: rgba(108, 99, 255, 0.15);
+  top: -80px;
+  right: -80px;
+}
+
+.art-orb-2 {
+  width: 200px;
+  height: 200px;
+  background: rgba(139, 92, 246, 0.1);
+  bottom: -60px;
+  left: -60px;
+}
+
+.register-form-side {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 32px;
+  background: var(--bg-primary);
+}
+
+.register-form-container {
+  width: 100%;
+  max-width: 440px;
+}
+
+.register-header {
+  margin-bottom: 36px;
+}
+
+.register-header h2 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.register-header p {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.register-submit {
+  width: 100%;
+  margin-top: 8px;
+  padding: 14px;
+  font-size: 1rem;
+}
+
+@media (max-width: 768px) {
+  .register-page {
+    flex-direction: column;
+  }
+  .register-art {
+    flex: 0 0 auto;
+    padding: 48px 24px;
+    min-height: 220px;
+  }
+  .art-content {
+    padding: 0;
+  }
+  .art-title { font-size: 1.8rem; }
+  .art-features { flex-direction: row; flex-wrap: wrap; justify-content: center; }
+  .register-form-side {
+    padding: 32px 20px;
+  }
+}
